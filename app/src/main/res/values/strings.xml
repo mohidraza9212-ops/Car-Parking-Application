@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Parking Slots Management</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="book_slot">Book Slot</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="vehicles">Vehicles</string>
+    <string name="payments">Payments</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="select_location">Select Parking Location</string>
+    <string name="select_vehicle">Select Vehicle Category</string>
+    <string name="select_floor">Select Floor / Level</string>
+    <string name="select_slot">Select Available Slot</string>
+    <string name="select_duration">Select Duration</string>
+    <string name="additional_services">Additional Services</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="confirm_booking">Confirm &amp; Book Slot</string>
+</resources>

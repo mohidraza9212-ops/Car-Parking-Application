@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#FF9800</color>
+    <color name="bg">#F4F6F9</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="input_bg">#FFFFFF</color>
+    <color name="input_stroke">#CCCCCC</color>
+    <color name="hint_color">#757575</color>
+    <color name="slot_available">#2E7D32</color>
+    <color name="slot_booked">#C62828</color>
+    <color name="slot_selected">#1565C0</color>
+</resources>

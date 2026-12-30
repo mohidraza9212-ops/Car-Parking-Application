@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="login">لاگ ان</string>
+    <string name="register">رجسٹر</string>
+    <string name="forgot_password">پاس ورڈ بھول گئے؟</string>
+    <string name="reset_password">پاس ورڈ ری سیٹ</string>
+    <string name="book_slot">سلاٹ بک کریں</string>
+    <string name="my_bookings">میری بکنگز</string>
+    <string name="vehicles">گاڑیاں</string>
+    <string name="payments">ادائیگیاں</string>
+    <string name="profile">پروفائل</string>
+    <string name="settings">سیٹنگز</string>
+    <string name="select_location">پارکنگ کی جگہ منتخب کریں</string>
+    <string name="select_vehicle">گاڑی کی قسم منتخب کریں</string>
+    <string name="select_floor">فلور منتخب کریں</string>
+    <string name="select_slot">دستیاب سلاٹ منتخب کریں</string>
+    <string name="select_duration">وقت کی مدت منتخب کریں</string>
+    <string name="additional_services">اضافی خدمات</string>
+    <string name="payment_method">ادائیگی کا طریقہ</string>
+    <string name="confirm_booking">بکنگ کی تصدیق کریں</string>
+</resources>
